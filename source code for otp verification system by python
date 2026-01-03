@@ -2,12 +2,9 @@ import tkinter as tk
 from twilio.rest import Client
 from tkinter import messagebox
 import random
-
-# Twilio credentials
-account_sid = "AC547ae996022853a6c9b12309ed6bf992"
-auth_token = "07509cd36f60cbe76d5f5f72bb5ab8e6"
-twilio_phone_number = "+1 917 746 5975"
-
+from feature.otpsend import send_otp
+from feature.otpverify import verify_otp
+from cred import account_sid, auth_token, twilio_phone_number
 # Generate random OTP
 otp = str(random.randint(1000, 9999))
 
@@ -29,13 +26,13 @@ client = Client(account_sid, auth_token)
         messagebox.showerror("Error", "Please enter a phone number.")
 '''
 # Function to verify OTP
-def verify_otp():
+'''def verify_otp():
     user_otp = otp_entry.get()
     if user_otp == otp:
         messagebox.showinfo("Success", "OTP Verified Successfully!")
         root.destroy()
     else:
-        messagebox.showerror("Error", "Invalid OTP. Please try again.")
+        messagebox.showerror("Error", "Invalid OTP. Please try again.")'''
 
 # GUI setup
 root = tk.Tk()
