@@ -11,28 +11,9 @@ otp = str(random.randint(1000, 9999))
 # Initialize Twilio client
 client = Client(account_sid, auth_token)
 
-# Function to send OTP via Twilio
-'''def send_otp():
-    phone_number = phone_entry.get()
-    
-    if phone_number:
-        message = client.messages.create(
-            body=f'Your OTP is: {otp}',
-            from_=twilio_phone_number,
-            to=phone_number
-        )
-        messagebox.showinfo("OTP Sent", "OTP has been sent to your phone.")
-    else:
-        messagebox.showerror("Error", "Please enter a phone number.")
-'''
-# Function to verify OTP
-'''def verify_otp():
-    user_otp = otp_entry.get()
-    if user_otp == otp:
-        messagebox.showinfo("Success", "OTP Verified Successfully!")
-        root.destroy()
-    else:
-        messagebox.showerror("Error", "Invalid OTP. Please try again.")'''
+
+
+
 
 # GUI setup
 root = tk.Tk()
